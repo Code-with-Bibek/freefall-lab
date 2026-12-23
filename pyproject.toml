@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "freefall-lab"
+version = "0.1.0"
+description = "Educational skydiving / parachute descent physics simulation (stdlib only)"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+keywords = ["physics", "simulation", "skydiving", "parachute", "education"]
+dependencies = []
+
+[project.scripts]
+freefall-lab = "freefall_lab.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
